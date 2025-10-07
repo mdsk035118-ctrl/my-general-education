@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>通識作業 — 最簡單單頁網站</title>
+  <style>
+    body{font-family: system-ui, -apple-system, 'Helvetica Neue', Arial; max-width:800px;margin:40px auto;padding:20px;line-height:1.6;color:#111}
+    header{border-bottom:1px solid #ddd;padding-bottom:12px;margin-bottom:18px}
+    h1{margin:0;font-size:1.6rem}
+    .meta{color:#555;margin-top:6px}
+    section.card{background:#f9f9f9;padding:16px;border-radius:8px;border:1px solid #eee}
+    .btn{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:6px;text-decoration:none;border:1px solid #ccc}
+    @media print{ .btn{display:none} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>通識作業標題：我的（主題）心得</h1>
+    <div class="meta">學生：姓名｜課程：通識課名稱｜日期：2025-10-07</div>
+  </header>
+
+  <section class="card">
+    <h2>作業說明（老師給的簡短要求）</h2>
+    <p>請在此寫出你的作業內容或心得（建議 300 字左右）。範例如下：
+    </p>
+    <p id="content">（在此替換成你的文字）</p>
+
+    <a class="btn" href="#" onclick="window.print();return false;">列印 / 儲存為 PDF</a>
+  </section>
+
+  <footer style="margin-top:22px;color:#666;font-size:0.9rem">
+    本頁為最簡單單頁 HTML 範本，直接存成 <code>.html</code> 檔案並以瀏覽器開啟即可交作業。
+  </footer>
+
+  <script>
+    // 範例：如果你想自動填入一段示範心得，可取消下面註解並修改文字
+    /*document.getElementById('content').textContent = '我在這學期的通識課學到...（把這段替換成 300 字的心得）';*/
+  </script>
+</body>
+</html>
